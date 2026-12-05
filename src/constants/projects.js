@@ -12,7 +12,7 @@ export const fallbackProjects = [
     status: "Live",
     image: "/images/brand-logo.png",
     github: "https://github.com/syahreza-satria/personal-website",
-    demo_link: "https://syahreza-satria.xyz",
+    demo_link: "https://syahreza-satria.ai.id",
     role: "Full-Stack Engineer & Lead UI/UX Designer",
     features: [
       "Mobile-first responsive layout constrained strictly to max-w-4xl",

@@ -24,7 +24,7 @@ const dmSans = DM_Sans({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://syahreza-satria.xyz"),
+  metadataBase: new URL("https://syahreza-satria.ai.id"),
   title: {
     default: "Syahreza Satria — Hybrid Developer & Creative Specialist",
     template: "%s | Syahreza Satria",
@@ -44,20 +44,20 @@ export const metadata = {
     "Bandung",
     "Indonesia",
   ],
-  authors: [{ name: "Syahreza Satria", url: "https://syahreza-satria.xyz" }],
+  authors: [{ name: "Syahreza Satria", url: "https://syahreza-satria.ai.id" }],
   creator: "Syahreza Satria",
   publisher: "Syahreza Satria",
   openGraph: {
     title: "Syahreza Satria — Where Code Meets Creativity",
     description:
       "Portfolio & personal branding of Syahreza Satria. Hybrid Software Engineer & Creative Specialist.",
-    url: "https://syahreza-satria.xyz",
+    url: "https://syahreza-satria.ai.id",
     siteName: "Syahreza Satria Personal Branding",
     images: [
       {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
+        url: "/embed-image.png",
+        width: 1733,
+        height: 907,
         alt: "Syahreza Satria Preview",
       },
     ],
@@ -69,7 +69,7 @@ export const metadata = {
     title: "Syahreza Satria — Hybrid Developer & Creative Specialist",
     description:
       "Where Code Meets Creativity. Web Development, UI/UX Design, and Digital Media.",
-    images: ["/og-image.png"],
+    images: ["/embed-image.png"],
   },
   robots: {
     index: true,

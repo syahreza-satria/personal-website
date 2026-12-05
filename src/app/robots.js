@@ -8,6 +8,6 @@ export default function robots() {
         "/projects/*/edit",
       ],
     },
-    sitemap: "https://syahreza-satria.xyz/sitemap.xml",
+    sitemap: "https://syahreza-satria.ai.id/sitemap.xml",
   };
 }

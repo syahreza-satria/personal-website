@@ -1,6 +1,6 @@
 # Project Showcase — Design System
 
-The visual language of syahreza-satria.xyz: a light paper page, oversized display type, pill navigation, ink cards and a single orange accent. The work sits up front; decoration is left out.
+The visual language of syahreza-satria.ai.id: a light paper page, oversized display type, pill navigation, ink cards and a single orange accent. The work sits up front; decoration is left out.
 
 Source of truth: tokens in `@theme` in [src/app/globals.css](src/app/globals.css), motion tokens in [src/constants/animation.js](src/constants/animation.js). This file explains how to use them. Visual references for the redesign are in `design-reference/` (mockup HTML, not app code).
 

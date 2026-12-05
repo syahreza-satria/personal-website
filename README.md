@@ -1,6 +1,6 @@
 # Syahreza Satria — Portfolio
 
-The personal portfolio of Syahreza Satria, a hybrid developer and creative specialist based in Bandung, Indonesia. Live at **[syahreza-satria.xyz](https://syahreza-satria.xyz)**.
+The personal portfolio of Syahreza Satria, a hybrid developer and creative specialist based in Bandung, Indonesia. Live at **[syahreza-satria.ai.id](https://syahreza-satria.ai.id)**.
 
 It shows projects, experience, certificates and gear, has a real-time guestbook, and includes a built-in admin mode so the owner can manage every piece of content from the site itself.
 
@@ -153,7 +153,7 @@ If Supabase is empty or unreachable, Home and Work fall back to the sample proje
 ├── design-reference/       # Mockups of the redesign (reference only, not app code)
 ├── design-system.md        # Colours, type, shape, components, motion rules
 ├── CLAUDE.md               # Architecture notes and conventions for AI coding agents
-├── public/                 # brand-logo.png, og-image.png
+├── public/                 # brand-logo.png, embed-image.png
 └── src/
     ├── app/                # App Router pages; per-page metadata in sibling layout.js files
     │   ├── page.js         # Home

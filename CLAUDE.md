@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Personal portfolio of Syahreza Satria (https://syahreza-satria.xyz). Next.js 16 App Router + React 19, plain JavaScript (no TypeScript), Tailwind CSS v4, Supabase as the only backend. The UI copy is English; some user-facing strings and code comments are Indonesian.
+Personal portfolio of Syahreza Satria (https://syahreza-satria.ai.id). Next.js 16 App Router + React 19, plain JavaScript (no TypeScript), Tailwind CSS v4, Supabase as the only backend. The UI copy is English; some user-facing strings and code comments are Indonesian.
 
 ## Commands
 
