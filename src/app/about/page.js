@@ -15,7 +15,7 @@ import Reveal, { RevealItem } from "@/components/custom/Reveal";
 import DrawRule from "@/components/custom/DrawRule";
 
 // Set to an image path (e.g. "/images/portrait.jpg") once a portrait exists; until then a placeholder shows.
-const PORTRAIT_SRC = null;
+const PORTRAIT_SRC = "/potrait.webp";
 
 const fallbackExperiences = [
   {
